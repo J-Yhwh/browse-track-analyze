@@ -21,7 +21,7 @@ Utilising Data Analytics, Python-based scraping tools, Streamlit and a Jupyter i
 - **Visualisation**: Streamlit,  Matplotlib, Seaborn, XGBoost
 - **Future Enhancements**:  Machine Learning for tracker pattern analysis and risk scoring
 
-### Improvisations (Updated 15 October 2026)
+### Improvisations (Updated 11 December 2026)
 - **Consolidation of scraping tools**:  Plans to combine the scraping tools for different browsers running on the same platform/OS into Master-Scripts.
 - **DONE ✅:
   1) **MacOS** Folder containing the Master Py-script for various browsers (Safari/Brave/Chrome/Firefox/Opera), arranged _modularly__ in a single ```extract_cookies_macos.py``` master-file for better directory-integration and performance.
@@ -29,10 +29,11 @@ Utilising Data Analytics, Python-based scraping tools, Streamlit and a Jupyter i
   3) **Mobile** Folder containing Master Py-script of various _modular__ browser-scraping tools running on **iOS** operating system, utilising **Playwright** simulation.
   4) **Android** Master Py-script equivalent of _modular__ browser-scraping tools running on Android added to  **Mobile** folder.
   5) **Playwright** integration across all desktop scripts - MacOS and Windows - for consistency in results and acceleration of outcome
+  6) Inclusion of **Linux** OS Playwright simulation Masterscript
 
 - **IN PROGRESS ✍🏽:
   1) Additional or complete conversion to asynchronous data production architecture, towards an event-driven architecture (EDA)
-  2) Possible inclusion of **Linux** OS into test metrics (tentative)  
+  2) Finalisation of  **Linux** OS manual Macterscript (in progress)
 
 
 ### BADGES ###

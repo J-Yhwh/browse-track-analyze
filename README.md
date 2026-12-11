@@ -79,11 +79,15 @@ browse-track-analyze/
     └── test.py                # confirms all relevant project libraries & dependencies
     └── compare_cookies.py     # (optional) future merge script
     └── report.py              # Report generation (JSON/CSV/HTML)
+    └── Linux/
+    ├── extract_cookies_linux_masterscript.py                    # Py Master-script |  Linux (upcoming)
+    └── extract_cookies_linux_playwright_masterscript.py.        # Py PLAYWRIGHT-simulation Master-script | Linux
     └── MacOS/
     │   ├── extract_cookies_macos_masterscript.py                # Py Master-script | MacOS
-        └── extract_cookies_macos_playwright_masterscript.py.    # Py PLAYWRIGHT-simulation Master-script | MacOS
+        └── extract_cookies_macos_playwright_masterscript.py     # Py PLAYWRIGHT-simulation Master-script | MacOS
     └── WindowsOS/    
-    │   ├── extract_cookies_windows_os_masterscript.py        # Py Master-script for Windows
+    │   ├── extract_cookies_windows_os_masterscript.py           # Py Master-script |  Windows
+        └── extract_cookies_windows_playwright_masterscript.py   # Py PLAYWRIGHT-simulation Master-script | Windows
     └── Mobile/
     │   ├── extract_cookies_ios_masterscript.py     # Py Master-script for iOS (by Playwright simulation)
         └── extract_cookies_android_masterscript.py # Py Master-script for Android (by Playwright simulation)

@@ -1,7 +1,6 @@
 # Copyright (c) 2026. Jac LL.
 # All Rights Reserved.
 
-
 import csv
 
 from pathlib import Path

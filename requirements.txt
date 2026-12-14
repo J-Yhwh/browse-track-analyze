@@ -2,6 +2,7 @@
 pycookiecheat >=0.8.0    #for Chrome-based cookies (incl. Brave)
 playwright>=1.48.0
 requests>=2.32.0
+browser-cookie3>=0.19.1
 
 # Core Dependencies
 pandas>=2.2.0           # for CSV/HTML imports

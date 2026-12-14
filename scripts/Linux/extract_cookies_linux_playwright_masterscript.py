@@ -116,7 +116,7 @@ def save_cookies_to_csv(cookies, browser_name):
 
     with open(filename, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
-        wwriter.headwriter()
+        writer.headwriter()
         for cookie in cookies:
             writer.writerow({k: cookie.get(k, "") for k in fieldnames})
 
@@ -131,7 +131,7 @@ if __name__ == "__main__":
     save_cookies_to_csv(chrome_cookies, "chrome")
 
     edge_cookies = extract_edge_cookies()
-    save_cookeis_to_csv(edge_cookies, "edge")
+    save_cookies_to_csv(edge_cookies, "edge")
 
     firefox_cookies = extract_firefox_cookies()
     save_cookies_to_csv(firefox_cookies, "firefox")

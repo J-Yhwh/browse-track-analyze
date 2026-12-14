@@ -33,7 +33,7 @@ Utilising Data Analytics, Python-based scraping tools, Streamlit and a Jupyter i
 
 - **IN PROGRESS ✍🏽:
   1) Additional or complete conversion to asynchronous data production architecture, towards an event-driven architecture (EDA)
-  2) Finalisation of  **Linux** OS manual Macterscript (in progress)
+  2) Finalisation of  **Linux** OS manual Masterscript (in progress)
 
 
 ### BADGES ###

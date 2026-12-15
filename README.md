@@ -29,11 +29,10 @@ Utilising Data Analytics, Python-based scraping tools, Streamlit and a Jupyter i
   3) **Mobile** Folder containing Master Py-script of various _modular__ browser-scraping tools running on **iOS** operating system, utilising **Playwright** simulation.
   4) **Android** Master Py-script equivalent of _modular__ browser-scraping tools running on Android added to  **Mobile** folder.
   5) **Playwright** integration across all desktop scripts - MacOS and Windows - for consistency in results and acceleration of outcome
-  6) Inclusion of **Linux** OS Playwright simulation Masterscript
+  6) Inclusion of **Linux** scripts (OS manual Masterscript __and__ Playwright simulation Masterscript)
 
 - **IN PROGRESS ✍🏽:
   1) Additional or complete conversion to asynchronous data production architecture, towards an event-driven architecture (EDA)
-  2) Finalisation of  **Linux** OS manual Masterscript (in progress)
 
 
 ### BADGES ###
@@ -81,7 +80,7 @@ browse-track-analyze/
     └── compare_cookies.py     # (optional) future merge script
     └── report.py              # Report generation (JSON/CSV/HTML)
     └── Linux/
-    ├── extract_cookies_linux_masterscript.py                    # Py Master-script |  Linux (upcoming)
+    ├── extract_cookies_linux_masterscript.py                    # Py Master-script |  Linux 
     └── extract_cookies_linux_playwright_masterscript.py.        # Py PLAYWRIGHT-simulation Master-script | Linux
     └── MacOS/
     │   ├── extract_cookies_macos_masterscript.py                # Py Master-script | MacOS

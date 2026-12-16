@@ -1,16 +1,16 @@
 
 # BROWSER TRACKER ANALYZER - CONCEPT 
 
-__Privacy focused cross-platform cookie-scraping and analytics tool across browsers and operating systems.__ 
+__Privacy focused cross-platform cookie-scrapping and analytics tool across browsers and operating systems.__ 
 
 ### Goal
-Utilising Data Analytics, Python-based scraping tools, Streamlit and a Jupyter interactive notebook to highlight the prevalence of cookies and their  behaviour across different browsers and operating systems, to raise awareness about digital privacy and security issues in real-world environments. 
+Utilising Data Analytics, Python-based scrapping tools, Streamlit and a Jupyter interactive notebook to highlight the prevalence of cookies and their  behaviour across different browsers and operating systems, to raise awareness about digital privacy and security issues in real-world environments. 
 
 ### Key Highlights
 - **Cross-platform consistency**: Extracts cookies from Safari(MacOS), Brave(MacOS & Windows), Microsoft Edge(Windows), Chrome(AndroidOS) and Safari(iOS) browser simulation via Playwright. 
 - **Privacy & Compliance Focus**:  Captures detailed cookie metadata(domain, name, value, path, secure, httpOnly, expiry, etc), traits highly relevant to data protection, tracking transparency, and regulatory compliance. 
 - **Clean Architecture**: Modular scripts, raw data output, and planned interactive dashboard.
-- **Real-world skills**: Automation, data-scraping, cross-OS comparison, EDA, and privacy-conscious development.
+- **Real-world skills**: Automation, data-scrapping, cross-OS comparison, EDA, and privacy-conscious development.
 - **Dashboard**:  includes inter-OS comparison, e.g quantity & prevalence of cookies in Brave vs Safari vs Explorer at al, running in Windows vs MacOS)
 *  **Advanced EDA visualization**: Using Matplotlib and Seaborn
 *  **Machine learning pipelines**: Includes clustering + invasiveness detection and prediction across platforms
@@ -53,10 +53,10 @@ Utilising Data Analytics, Python-based scraping tools, Streamlit and a Jupyter i
 
 ⚠️ __Security & Privacy Disclaimer: Metadata Harvesting__
 This repository and its associated tools interacts actively with web-browsers, which may contain sensitive metadata content.
-Please be advised that automated scraping utilities often extract a lot more than just visible information; background metadata like __active session cookies, authentication tokens, IP headers and local storage values can be revealed__.  Running unauthorised scraping tools, or granting them deep DOM/Inspection privileges poses high security and privacy risks, including account hijacking, private data exposure, and unauthorised tracking.
+Please be advised that automated scrapping utilities often extract a lot more than just visible information; background metadata like __active session cookies, authentication tokens, IP headers and local storage values can be revealed__.  Running unauthorised scrapping tools, or granting them deep DOM/Inspection privileges poses high security and privacy risks, including account hijacking, private data exposure, and unauthorised tracking.
 Any use of third-party utilities, or metadata analysis pipelines within this project comes entirely at user's own risk. 
 
-__The maintainers of this repository disclaim all liability for data breaches or security compromises resulting from external scraping activities.
+__The maintainers of this repository disclaim all liability for data breaches or security compromises resulting from external scrapping activities.
 Use code with caution.__
 
 __________________________________________________________________________________________________________________________________________________
@@ -123,18 +123,22 @@ playwright install  --with-deps
 
 ### QUICK START ###
 ```
-bash
 ## Run MacOS Browser(s) cookie extractions
-python3  scripts/MacOS/extract_cookies_macos.py 
+bash
+python3  scripts/MacOS/extract_cookies_macos_masterscript.py
+         scripts/MacOS/extract_cookies_macos_playwright_masterscript.py 
 
 ## Run iOS emulation cookie extraction
 python3  scripts/extracts/ios/emulation.py
 
+
 ## Run Windows Browser(s) cookie extractions
-python scripts\WindowsOS\extract_cookies_windows_os.py
+Powershell 
+python  scripts\WindowsOS\extract_cookies_windows_masterscript.py
+        scripts\WindowsOS\extract_cookies_windows_playwright_masterscript.py
 
 ## Run AndroidOS emulation cookie extraction
-python scripts\extracts\android\emulation.py
+python  scripts\extracts\android\emulation.py
 
 ## Create EDA notebook for deeper visual presentation of cookie behaviour analytics (optional)
 bash pip3 install jupyter  (if not in system)
@@ -185,8 +189,8 @@ Two versions available in `src/`:
 ### UPDATES - VER.2.0.1 AUG 2026 ###
   
 *  Inclusion of Android OS, by additional Playwright-simulation scripting .py tools to `/scripts` folder, for Brave and Chrome browsers on Android.
-*  Added three additional third-party browsers (Chrome, Firefox, Opera) to MacOS for scraping
-*  Organised separate scraping tools for all browsers running on MacOS by consolidation into one Master-list - 'extract_cookies_macos.py' file
+*  Added three additional third-party browsers (Chrome, Firefox, Opera) to MacOS for scrapping
+*  Organised separate scrapping tools for all browsers running on MacOS by consolidation into one Master-list - 'extract_cookies_macos.py' file
 
 
 ### FUTURE ROADMAP (LONG-TERM) ###
